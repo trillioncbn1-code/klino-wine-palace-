@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#263a2d">
+    <meta name="description" content="Plan an unhurried Klino Wine Palace vineyard visit. Tell us when you'd like to come and how many guests are joining.">
+    <title>Visit Us — Klino Wine Palace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Klino Wine Palace home"><span class="brand-mark" aria-hidden="true">K</span><span class="brand-name">KLINO <span>WINE PALACE</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="/story">Our story</a><a href="/wines">The wines</a><a href="/visit" aria-current="page">Visit us</a><a class="nav-cta" href="/visit">Come on in <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-banner visit-banner">
+        <span class="eyebrow">There's a place for you</span>
+        <h1>Make an afternoon<br><em>of it.</em></h1>
+        <p>Wander the vines, taste what's open, stay for one more glass.</p>
+      </section>
+      <section class="visit">
+        <div class="visit-image" role="img" aria-label="An intimate outdoor wine table at the vineyard"></div>
+        <div class="visit-content">
+          <span class="eyebrow">Come as you are</span>
+          <h2>We'll put something<br><em>good on the table.</em></h2>
+          <p>Let us know when you're thinking of coming and how many lovely people are joining. We'll get back to you to make a plan.</p>
+          <form class="visit-form" id="inquiry-form">
+            <div class="form-row">
+              <label>Your name<input name="name" autocomplete="name" placeholder="How should we call you?" required minlength="2" maxlength="100"></label>
+              <label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="254"></label>
+            </div>
+            <div class="form-row">
+              <label>When are you thinking?<input name="date" type="date"></label>
+              <label>Lovely people coming<select name="guests" required><option value="2">2 guests</option><option value="1">Just me</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5 guests</option><option value="6">6 guests</option><option value="7">7 guests</option><option value="8">8 guests</option><option value="9">9 guests</option><option value="10">10 guests</option><option value="11">11 guests</option><option value="12">12 guests</option></select></label>
+            </div>
+            <label>A note for us <span class="optional">(optional)</span><textarea name="message" rows="2" maxlength="1000" placeholder="A question, a birthday, a favorite wine..."></textarea></label>
+            <div class="form-trap" aria-hidden="true"><label>Leave this field empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+            <div class="form-footer"><p class="form-status" id="form-status" role="status" aria-live="polite"></p><button class="button button-green" type="submit">Ask about a visit <span aria-hidden="true">→</span></button></div>
+          </form>
+          <div class="visit-details"><span>✳ By appointment, always personal</span><span>✳ Groups up to 12 guests</span></div>
+        </div>
+      </section>
+      <section class="closing-note section-wrap"><span class="eyebrow">We can't wait</span><p>A good afternoon<br>starts with <em>hello.</em></p><span class="closing-mark" aria-hidden="true">K.</span></section>
+    </main>
+    <footer class="site-footer"><a class="brand footer-brand" href="/"><span class="brand-mark" aria-hidden="true">K</span><span class="brand-name">KLINO <span>WINE PALACE</span></span></a><span>Grown with care. Poured with love.</span><span>© <span id="year"></span> Klino Wine Palace</span></footer>
+  </body>
+</html>

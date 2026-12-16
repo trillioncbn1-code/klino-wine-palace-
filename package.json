@@ -1,0 +1,10 @@
+{
+  "name": "klino-wine-palace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Klino Wine Palace landing page and tasting inquiry API",
+  "scripts": {
+    "build": "node --check server.js && node --check public/app.js",
+    "start": "node server.js"
+  }
+}

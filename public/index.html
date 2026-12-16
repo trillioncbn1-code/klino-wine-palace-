@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#263a2d">
+    <meta name="description" content="Discover Klino Wine Palace: small-batch wines, sun-soaked vineyards, and unhurried afternoons. Plan your visit to our family vineyard.">
+    <title>Klino Wine Palace — Rooted in the moment</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Klino Wine Palace home">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span class="brand-name">KLINO <span>WINE PALACE</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="/story">Our story</a>
+        <a href="/wines">The wines</a>
+        <a href="/visit">Visit us</a>
+        <a class="nav-cta" href="/visit">Come on in <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-image" role="img" aria-label="Golden hour over rolling vineyard hills"></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span></span> A little wild. A lot of heart.</p>
+          <h1 id="hero-title">Rooted in<br>the <em>moment.</em></h1>
+          <p class="hero-copy">Good wine takes its time. So should you.</p>
+          <a class="button button-light" href="/story">Find your way to Klino <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-caption"><span>38° 01' N &nbsp; 12° 32' E</span><span>Grown under the Mediterranean sun</span></div>
+        <span class="hero-index" aria-hidden="true">01 / 04</span>
+      </section>
+
+      <section class="intro section-wrap">
+        <div class="intro-kicker"><span class="eyebrow">A place to slow down</span><span class="little-star" aria-hidden="true">✳</span></div>
+        <div class="intro-copy">
+          <h2>Wine with a sense<br>of <em>place.</em></h2>
+          <p>Somewhere between the sea breeze and the late-afternoon light, the vines find their rhythm. We follow along — making honest, soulful wines that taste like the place we call home.</p>
+          <a class="text-link" href="/story">A little more about us <span aria-hidden="true">→</span></a>
+        </div>
+        <span class="section-number">01 — OUR PLACE</span>
+      </section>
+
+      <section class="landscape" aria-label="Our vineyard">
+        <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=2000&q=85" alt="Sunlit vineyard rows stretching across the hills">
+        <div class="landscape-note"><span>Made slowly.</span><span>Shared generously.</span></div>
+      </section>
+
+      <section class="wines section-wrap">
+        <div class="section-heading">
+          <div><span class="eyebrow">From our little corner</span><h2>Meet the <em>pour.</em></h2></div>
+          <p>Each bottle carries a little of the land, the season, and the hands that made it.</p>
+        </div>
+        <a class="text-link" href="/wines">Explore the wines <span aria-hidden="true">→</span></a>
+      </section>
+
+      <section class="home-visit">
+        <div class="visit-image" role="img" aria-label="An intimate outdoor wine table at the vineyard"></div>
+        <div class="home-visit-content">
+          <span class="eyebrow">There's a place for you</span>
+          <h2>Make an<br>afternoon <em>of it.</em></h2>
+          <p>Wander the vines, taste what's open, stay for one more glass. We’ll put something good on the table.</p>
+          <a class="button button-green" href="/visit">Plan your visit <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section class="closing-note section-wrap">
+        <span class="eyebrow">Until then</span><p>Keep a little room<br>for <em>something lovely.</em></p><span class="closing-mark" aria-hidden="true">K.</span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="/"><span class="brand-mark" aria-hidden="true">K</span><span class="brand-name">KLINO <span>WINE PALACE</span></span></a>
+      <span>Grown with care. Poured with love.</span>
+      <span>© <span id="year"></span> Klino Wine Palace</span>
+    </footer>
+  </body>
+</html>
